@@ -1,0 +1,14 @@
+# Upstream clones (tracked in their own repos)
+lerobot/
+SO101_Human_Teleop/
+# Local environments and caches
+.lerobot/
+__pycache__/
+*.pyc
+configs/.cache/
+# Large or personal data
+calib_data/
+configs/*.task
+*.csv
+!block1_bridge/mapping_test.csv
+*.log
